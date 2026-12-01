@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<!-- Portfolio landing page for GitHub Pages.
+     TO DO: add your LinkedIn link at the bottom (uncomment it). -->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Daniel Fernandez — IT Portfolio</title>
+<style>
+  :root{
+    --bg:#0f1720; --bg2:#151f2b; --card:#1a2633; --line:#263445;
+    --text:#e8edf2; --muted:#9fb0c0; --accent:#38bdf8; --accent2:#2dd4bf;
+    --chip:#223243;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    background:var(--bg); color:var(--text); line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:900px; margin:0 auto; padding:0 20px}
+  header{padding:64px 0 40px; border-bottom:1px solid var(--line)}
+  .eyebrow{color:var(--accent2); font-weight:600; letter-spacing:.08em; text-transform:uppercase; font-size:13px}
+  h1{font-size:clamp(30px,6vw,44px); line-height:1.15; margin:10px 0 8px}
+  .tagline{font-size:clamp(16px,3.5vw,20px); color:var(--muted); font-weight:500}
+  .bio{margin-top:18px; max-width:640px; color:#cdd8e3}
+  .certs{margin-top:22px; display:flex; flex-wrap:wrap; gap:10px}
+  .cert{background:var(--chip); border:1px solid var(--line); border-radius:999px; padding:6px 14px; font-size:14px; font-weight:600}
+  .cert span{color:var(--muted); font-weight:400; font-size:12px}
+  section{padding:44px 0; border-bottom:1px solid var(--line)}
+  h2{font-size:22px; margin-bottom:6px}
+  .sub{color:var(--muted); margin-bottom:24px; font-size:15px}
+  .grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:18px}
+  .project{background:var(--card); border:1px solid var(--line); border-radius:14px; padding:22px; display:flex; flex-direction:column; transition:border-color .15s, transform .15s}
+  .project:hover{border-color:var(--accent); transform:translateY(-2px)}
+  .project h3{font-size:17px; margin-bottom:8px}
+  .project p{color:var(--muted); font-size:14.5px; flex:1}
+  .tags{display:flex; flex-wrap:wrap; gap:6px; margin:14px 0 16px}
+  .tag{background:var(--bg2); border:1px solid var(--line); color:#bcd; border-radius:6px; padding:3px 9px; font-size:12px}
+  .link{color:var(--accent); text-decoration:none; font-weight:600; font-size:14px}
+  .link:hover{text-decoration:underline}
+  .skills{display:flex; flex-wrap:wrap; gap:10px}
+  .skill{background:var(--chip); border:1px solid var(--line); border-radius:8px; padding:8px 14px; font-size:14px}
+  footer{padding:40px 0 60px}
+  .soon{display:inline-block; margin-top:12px; color:var(--muted, #6b7280); font-size:.9em; font-style:italic}
+  .contacts{display:flex; flex-wrap:wrap; gap:14px; margin-top:14px}
+  .contacts a{color:var(--accent); text-decoration:none; font-weight:600}
+  .foot-note{color:var(--muted); font-size:13px; margin-top:22px}
+  .accentbar{height:4px; width:60px; background:linear-gradient(90deg,var(--accent),var(--accent2)); border-radius:2px; margin-bottom:28px}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="eyebrow">IT Portfolio</div>
+    <h1>Daniel Fernandez</h1>
+    <div class="tagline">Aspiring Systems Administrator &mdash; security-minded</div>
+    <p class="bio">Certified Spanish medical interpreter transitioning into IT. Student in Hunter Business School&rsquo;s Computer Technician / Networking Specialist program. I build and document a home lab, repurpose hardware into servers, and write practical study tools.</p>
+    <div class="certs">
+      <div class="cert">CompTIA A+ <span>in progress</span></div>
+      <div class="cert">CompTIA Network+ <span>in progress</span></div>
+      <div class="cert">CompTIA Security+ <span>in progress</span></div>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <div class="accentbar"></div>
+    <h2>Featured projects</h2>
+    <p class="sub">Hands-on work across Linux administration, networking, security, and hardware.</p>
+    <div class="grid">
+
+      <div class="project">
+        <h3>Hardware Refurb: 24/7 Server Build</h3>
+        <p>Full teardown, deep clean, and re-paste of an aging desktop, stripped to integrated graphics to run as a cool, low-power, always-on server.</p>
+        <div class="tags"><span class="tag">Teardown</span><span class="tag">BIOS</span><span class="tag">Thermal</span></div>
+        <a class="link" href="https://github.com/dfernandez1185/hardware-refurb-asus-tower">View on GitHub &rarr;</a>
+      </div>
+
+      <div class="project">
+        <h3>Home Lab: Ubuntu Server + Secure Remote Access</h3>
+        <p>Turned a spare laptop into a headless Ubuntu Server reachable securely from anywhere &mdash; on a Wi-Fi-only network with no router access &mdash; using Tailscale (WireGuard) and SSH. Includes a real netplan troubleshooting fix.</p>
+        <div class="tags"><span class="tag">Ubuntu Server</span><span class="tag">Tailscale</span><span class="tag">SSH</span><span class="tag">netplan</span></div>
+        <span class="soon">Write-up coming soon</span>
+      </div>
+
+      <div class="project">
+        <h3>Home Lab: Design &amp; Planning</h3>
+        <p>The architecture behind the lab: which machines play which role, how services reach me across two locations, and a private-by-default access model built around network constraints.</p>
+        <div class="tags"><span class="tag">Infrastructure</span><span class="tag">Networking</span><span class="tag">VPN</span></div>
+        <span class="soon">Write-up coming soon</span>
+      </div>
+
+      <div class="project">
+        <h3>Data Recovery: Locked Legacy Laptop</h3>
+        <p>Regained access to a 2009 laptop with a forgotten password and recovered the files &mdash; then used it as a live lesson in why physical access is a security risk and why full-disk encryption matters.</p>
+        <div class="tags"><span class="tag">WinPE</span><span class="tag">MBR/GPT</span><span class="tag">Security</span></div>
+        <span class="soon">Write-up coming soon</span>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Skills</h2>
+    <p class="sub">Building toward a sysadmin role with a security focus.</p>
+    <div class="skills">
+      <div class="skill">Linux server administration (CLI)</div>
+      <div class="skill">Windows</div>
+      <div class="skill">Networking &mdash; DHCP, DNS, VPN</div>
+      <div class="skill">Secure remote access (WireGuard, SSH)</div>
+      <div class="skill">Hardware build &amp; repair</div>
+      <div class="skill">Asset inventory</div>
+      <div class="skill">Troubleshooting &amp; documentation</div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Also building</h2>
+    <p class="sub">Study tools I built for my own CompTIA prep.</p>
+    <div class="grid">
+      <div class="project">
+        <h3>A+ Study Bench</h3>
+        <p>An interactive CompTIA A+ study app, hosted on GitHub Pages. Network+ and Security+ versions in the works.</p>
+        <a class="link" href="https://dfernandez1185.github.io/github.io/">View the app &rarr;</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <h2>Get in touch</h2>
+    <div class="contacts">
+      <a href="mailto:dfernandez.tech@gmail.com">dfernandez.tech@gmail.com</a>
+      <a href="https://github.com/dfernandez1185">GitHub</a>
+      <!-- <a href="https://www.linkedin.com/in/YOUR-PROFILE">LinkedIn</a> -->
+    </div>
+    <p class="foot-note">Certified Spanish Interpreter | Translation Services &nbsp;&middot;&nbsp; East Meadow, NY</p>
+  </div>
+</footer>
+</body>
+</html>
